@@ -9,3 +9,5 @@
 - セーブデータ削除: `clearData()`
 - セーブデータ改ざん: `changeMap('mapName')` ex) `changeMap('root')`
 - デバッグ描画系: `debugDrawState.position`, `debugDrawState.collider`, `debugDrawState.bvh`の`true/false`切り替えできる
+
+※セーブデータはlocalStorageに保存してあるのでそこ直接いじっても変えられます
