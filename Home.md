@@ -13,3 +13,6 @@
 - デバッグ描画系: `debugDrawState.position`, `debugDrawState.collider`, `debugDrawState.bvh`の`true/false`切り替えできる
 
 ※セーブデータはlocalStorageに保存してあるのでそこ直接いじっても変えられます
+
+## ステージ作るときに気を付けること
+- 高さが1マスぶんしかない隙間とかを作ると挟まってWキー押しっぱなしにしたときにうるさくなるので避けるべし
